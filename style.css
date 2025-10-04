@@ -1,0 +1,66 @@
+.container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.cards {
+  width: 100%;
+  height: 65vh;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  padding: 0px 20px;
+  transition: all 700ms ease;
+}
+.card {
+  border-radius: 50%/10%;
+  background-position: center;
+  transition: width 700ms ease;
+}
+.imgs1 {
+  background-image: url(./imgs/photo-1507525428034-b723cf961d3e.avif);
+}
+.imgs2 {
+  background-image: url(./imgs/photo-1572276596237-5db2c3e16c5d.avif);
+}
+.imgs3 {
+  background-image: url(./imgs/photo-1558979158-65a1eaa08691.avif);
+}
+.imgs4 {
+  background-image: url(./imgs/photo-1551009175-8a68da93d5f9.avif);
+}
+.imgs5 {
+  background-image: url(./imgs/photo-1549880338-65ddcdfd017b.avif);
+}
+
+.card1 {
+  width: 300px;
+  background-position: center;
+  background-size: cover;
+  border-radius: 20px;
+}
+
+.active {
+  width: 300px;
+  background-position: center;
+  background-size: cover;
+  border-radius: 20px;
+}
+
+@media only screen and (min-width: 1000px) {
+  .active {
+    width: 900px;
+    height: 100%;
+  }
+  .card1 {
+    width: 900px;
+  }
+}
+@media only screen and (max-width: 700px) {
+  .active {
+    width: 300px;
+    height: 100%;
+  }
+}
